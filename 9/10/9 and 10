@@ -1,0 +1,22 @@
+mkdir cd cherry
+git init
+git branch -M main
+echo "Original project" > pj.txt
+git add commit
+git log --oneline
+git checkout -b feature
+echo "Feature A">> pj.txt add and commit and repeat for feature B
+git log --oneline
+git checkout main
+cat pj.txt
+git cherry-pick 4d0ee88
+cat pj.txt
+git log --oneline
+git checkout feature 
+cat pj.txt
+-----------------------10---------------------------
+git log --oneline
+git show 8842804ee
+git show -s --format=fuller 5a3262f
+git show --format=fuller 5a3262f
+git show --stat 5a3262f
