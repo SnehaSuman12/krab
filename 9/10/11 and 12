@@ -1,0 +1,19 @@
+mkdir cd ex11
+git config --global --list
+echo "int a= 10;" >pl.txt
+git add commit "Initial pgm created
+int b= 20;">>pl.txt added var b
+int sum = a+b"; >>lit.txt Addition implemented
+git log --author="Sneha" --since="2026-12-10" --until="2026-12-11"
+git log --author="Sneha" --since="2026-12-10" --until="2026-12-11" --oneline
+git shortlog -sne
+git blame pl.txt
+git log --oneline
+git show 0ee1264y
+--------------------------------12-------------------------------
+gti log --oneline
+git show (choose the latest one)
+git revert 4w=ee9492
+cat pl.txt
+git log --oneline
+git status
