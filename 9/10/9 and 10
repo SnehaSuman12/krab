@@ -18,5 +18,5 @@ cat pj.txt
 git log --oneline
 git show 8842804ee
 git show -s --format=fuller 5a3262f
-git show --format=fuller 5a3262f
+git show --format=5a3262f
 git show --stat 5a3262f
