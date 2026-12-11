@@ -11,7 +11,10 @@ int main()
         printf("Book issues");
                 return 0;
 }
-
+git log
+ git log -5
+ git log --oneline -5
+ git log --graph --oneline
 git remote add origin htts://
 git remote add -v
 git push origin master
