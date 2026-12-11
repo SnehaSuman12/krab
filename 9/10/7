@@ -1,0 +1,31 @@
+# 1. Check commit history
+git log --oneline
+
+# 2. Check current branch
+git branch
+
+# 3. Connect local repository to GitHub
+git remote add origin YOUR_GITHUB_URL
+
+# 4. Verify remote connection
+git remote -v
+
+# 5. Push commits to GitHub
+git push -u origin master
+
+# 6. Create annotated tag
+git tag -a v1.0 -m "Version 1.0 Release"
+
+# 7. List available tags
+git tag
+
+# 8. Display tag details
+git show v1.0
+
+# 9. Display commit hash associated with tag
+git rev-list -n 1 v1.0
+
+git log --oneline --decorate
+# 10. Push tag to GitHub
+git push origin v1.0
+
