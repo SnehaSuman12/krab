@@ -1,0 +1,17 @@
+mkdir cd lib
+git init
+vi lib.c git add git commit -m " frisdt sec third fouth fifth commit"
+#include<stdio.h>
+int main()
+{
+        printf("Libraray Manangement system");
+        printf("Book registration");
+        printf("Book issue module");
+        printf("Add book");
+        printf("Book issues");
+                return 0;
+}
+
+git remote add origin htts://
+git remote add -v
+git push origin master
